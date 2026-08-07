@@ -40,13 +40,3 @@
 ![](https://github-stats-extended.vercel.app/api?username=greltel&theme=dark&hide_border=false&include_all_commits=true)<br/>
 
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=greltel&theme=dark&hide_border=false)](https://github.com/greltel)<br/>
-
----
-[![](https://komarev.com/ghpvc/?username=greltel&style=flat-square&color=blue)](https://github.com/greltel)
-
-
-<!--
-**greltel/greltel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
