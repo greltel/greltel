@@ -37,10 +37,10 @@
 
 ### :fire: My Stats :
 
-![](https://github-readme-stats.vercel.app/api?username=greltel&theme=dark&hide_border=false&include_all_commits=true&v=1)<br/>
+![](https://github-stats-extended.vercel.app/api?username=greltel&theme=dark&hide_border=false&include_all_commits=true)<br/>
 
 ---
-![](https://komarev.com/ghpvc/?username=greltel&style=flat-square&color=blue)
+[![](https://komarev.com/ghpvc/?username=greltel&style=flat-square&color=blue)](https://github.com/greltel)
 
 
 <!--
