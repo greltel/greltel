@@ -23,17 +23,15 @@
 
 More: [IDoctor](https://github.com/greltel/IDoctor) · [SALVage](https://github.com/greltel/salvage) · [ABAP Point Gate](https://github.com/greltel/abap-point-gate) · [ABAP Dynamic Assignment](https://github.com/greltel/abap-dynamic-assignment) · [ABAP Form Translator](https://github.com/greltel/abap-form-translator) · [Bill of Exchange Manager](https://github.com/Nexform/bill-of-exchange-manager)
 
-### 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-drakos/)
-<a href="https://profile.sap.com/u/Greltel">
-  <img src="https://img.shields.io/badge/SAP%20Community-Profile-007DB8?style=for-the-badge&logo=sap&logoColor=white" height="20" alt="SAP Profile">
-</a>
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19413644/george-drakos)
-
 ### Talks
 
 - **ABAPConf 2025, Vienna:** Smart ABAP: Design Patterns for Real-World Scenarios ([video](https://www.youtube.com/live/Zo3VHjc84f4?t=28776) · [code](https://github.com/greltel/abapconf-2025))
 - **ABAPConf 2024:** Advanced New ABAP ([video](https://www.youtube.com/live/_5dnL6AZfnA?t=23542) · [code](https://github.com/greltel/abapconf-2024))
+
+### 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-drakos/)
+[![SAP Community](https://img.shields.io/badge/SAP%20Community-Profile-007DB8?style=for-the-badge&logo=sap&logoColor=white)](https://profile.sap.com/u/Greltel)
+[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19413644/george-drakos)
 
 ### :hammer_and_wrench: Languages and Tools :
 
