@@ -5,7 +5,7 @@
   
 </div>
 
-### :woman_technologist: About Me:
+### About Me:
 🔭 Freelance SAP Technical Consultant (ABAP) based in Athens, Greece, and founder of [Nexform Consulting](https://github.com/Nexform). SAP Champion.
 💡 My expertise lies in Classic ABAP as well as Cloud & Clean Core Development (ABAP Cloud, RAP, BTP)<br>
 👯 Would love to collaborate for Software Development Projects that involve ABAP Coding<br>
