@@ -6,10 +6,22 @@
 </div>
 
 ### :woman_technologist: About Me:
-🔭 I’m currently working as a Freelance SAP Technical Consultant<br> 
+🔭 Freelance SAP Technical Consultant (ABAP) based in Athens, Greece, and founder of [Nexform Consulting](https://github.com/Nexform). SAP Champion.
 💡 My expertise lies in Classic ABAP as well as Cloud & Clean Core Development (ABAP Cloud, RAP, BTP)<br>
-🌱 I’m learning SAP UI5/Fiori, OData,RAP, Javascript and Node JS( for CAP Projects )<br>
 👯 Would love to collaborate for Software Development Projects that involve ABAP Coding<br>
+
+### Open source
+
+| Project | What it does |
+|---|---|
+| [ABAP Mutation Testing](https://github.com/greltel/abap-mutation-testing) | GitHub Action that shows which changes to your ABAP code your unit tests do not notice |
+| [RAP Lens](https://github.com/Nexform/rap-lens) | Flow map and RAP-specific lint for business objects, in Eclipse and VS Code |
+| [ABAP Cloud Utilities](https://github.com/greltel/abap-cloud-utilities) | Reusable, Cloud-ready utility classes |
+| [ABAP Cloud Logger](https://github.com/greltel/abap-cloud-logger) | Fluent application logging for ABAP Cloud |
+| [ABAP Test Kit](https://github.com/greltel/abap-test-kit) | Readable stubs, spies and mocks for ABAP Unit |
+| [Clean Core Readiness](https://github.com/Nexform/clean-core-readiness) | Reports custom code by clean core level (A–D) |
+
+More: [IDoctor](https://github.com/greltel/IDoctor) · [SALVage](https://github.com/greltel/salvage) · [ABAP Point Gate](https://github.com/greltel/abap-point-gate) · [ABAP Dynamic Assignment](https://github.com/greltel/abap-dynamic-assignment) · [ABAP Form Translator](https://github.com/greltel/abap-form-translator) · [Bill of Exchange Manager](https://github.com/Nexform/bill-of-exchange-manager)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-drakos/)
